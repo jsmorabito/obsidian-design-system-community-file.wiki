@@ -1,0 +1,1 @@
+Page explaining colors used in Obsidian
