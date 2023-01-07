@@ -1,0 +1,1 @@
+Page explaining Obsidian's typography
